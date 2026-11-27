@@ -1,5 +1,6 @@
 name: Deploy to hu10ry.github.io/games/ac-gamecube
 
+
 on:
   push:
     branches: ["main"]
